@@ -11,7 +11,7 @@
 The description should contain the following headings and the related content:
 
     #### What does this PR do?
-    #### Description of Task to be completed?
+    #### Description of Task completed?
     #### How should this be manually tested?
     #### Any background context you want to provide?
     #### What are the relevant pivotal tracker stories?
